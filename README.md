@@ -28,7 +28,7 @@ On the side I'm working my way into AI platforms. I want to know how to put lang
 
 I'm the founder of <a href="https://cicdx.com">CICDX</a>, which converts CI/CD pipelines between Jenkins, GitHub Actions, GitLab CI, CircleCI and Azure Pipelines. It's in early access.
 
-I'm available for new projects from July 2027. You can reach me at <a href="mailto:hi@wesa.dev">hi@wesa.dev</a>.
+You can reach me at <a href="mailto:hi@wesa.dev">hi@wesa.dev</a>.
 
 <p align="center">
   <a href="https://www.wesa.dev"><img src="https://img.shields.io/badge/Website-wesa.dev-0f172a?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
